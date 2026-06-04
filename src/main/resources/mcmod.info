@@ -1,0 +1,21 @@
+{
+  "modListVersion": 2,
+  "modList": [{
+    "modid": "foamfix",
+    "name": "FoamFix",
+    "description": "BugfixMod: updated, enhanced, rebranded.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "https://github.com/asiekierka/FoamFix17",
+    "updateUrl": "",
+    "authorList": [ "williewillus", "asie" ],
+    "credits": "CuleGooner, Forge, Mojang, jonathan2520",
+    "logoFile": "",
+    "screenshots": [],
+    "parent": "",
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "useDependencyInformation": "true"
+  }]
+}
